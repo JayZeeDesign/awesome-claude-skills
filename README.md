@@ -39,6 +39,7 @@ This repository includes a diverse collection of example skills demonstrating di
 
 ## Enterprise & Communication
 - **brand-guidelines** - Apply Anthropic's official brand colors and typography to artifacts
+- **eu-einvoicing** - Build, validate, auto-fix, and export compliant European EN 16931 electronic invoices (XRechnung 3.0, Factur-X PDF/A-3b, Peppol BIS 3.0, KSeF), verify 9-country EU VAT/Peppol IDs offline, and map invoices to DATEV EXTF and French FEC ledgers ([source](https://github.com/francis-lhj1994/eu-einvoice-skill))
 - **internal-comms** - Write internal communications like status reports, newsletters, and FAQs
 - **theme-factory** - Style artifacts with 10 pre-set professional themes or generate custom themes on-the-fly
 
