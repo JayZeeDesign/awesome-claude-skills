@@ -35,6 +35,7 @@ This repository includes a diverse collection of example skills demonstrating di
 ## Development & Technical
 - **artifacts-builder** - Build complex claude.ai HTML artifacts using React, Tailwind CSS, and shadcn/ui components
 - **mcp-server** - Guide for creating high-quality MCP servers to integrate external APIs and services
+- **soloknuckle** - Local CLI/MCP hygiene gate that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push ([repo](https://github.com/z99wE/soloknuckle))
 - **webapp-testing** - Test local web applications using Playwright for UI verification and debugging
 
 ## Enterprise & Communication
