@@ -111,3 +111,4 @@ The markdown content below contains the instructions, examples, and guidelines t
 Skills are a great way to teach Claude how to get better at using specific pieces of software. As we see awesome example skills from partners, we may highlight some of them here:
 
 - **Notion** - [Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)
+- **Leadsets** - [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills): GTM skills that build B2B prospect lists, enrich and verify contacts, research accounts and clean CRM records
