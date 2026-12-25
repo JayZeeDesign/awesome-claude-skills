@@ -30,6 +30,7 @@ This repository includes a diverse collection of example skills demonstrating di
 ## Creative & Design
 - **algorithmic-art** - Create generative art using p5.js with seeded randomness, flow fields, and particle systems
 - **canvas-design** - Design beautiful visual art in .png and .pdf formats using design philosophies
+- **martllm** - Generate and edit images, video, voice-overs, music and 3D through one prepaid balance, quoting each request's maximum cost before it runs
 - **slack-gif-creator** - Create animated GIFs optimized for Slack's size constraints
 
 ## Development & Technical
